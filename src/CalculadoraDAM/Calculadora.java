@@ -2,7 +2,9 @@ package CalculadoraDAM;
 
 public class Calculadora {
 	public static void main(String[] args) {
-        System.out.println("calculadora de Félix");
+
+        System.out.println("Bienvenido a la calculadora de Félix");
+
     }
 	
 	
